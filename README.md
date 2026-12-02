@@ -175,7 +175,6 @@ while (1)
 ```
 
 ## Circuit Connections
-<img width="1156" height="532" alt="image" src="https://github.com/user-attachments/assets/966a3fee-39ac-44b9-85ab-31be2542ca22" />
 
 
 ### Slot 1 Pushbutton
@@ -370,7 +369,7 @@ Entry Gate: CLOSED
 
 The onboard LED connected to **PB3** turns **ON** when the parking area is full.
 
-![Uploading image.png…]()
+<img width="1156" height="532" alt="image" src="https://github.com/user-attachments/assets/966a3fee-39ac-44b9-85ab-31be2542ca22" />
 
 
 ---
